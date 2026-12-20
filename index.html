@@ -926,6 +926,7 @@ body.deep-sleep #felt {
   <button class="btn" id="bMusic" aria-pressed="true">Music</button>
   <button class="btn sm" id="bDemo" title="Demo first win (Jason)" aria-label="Demo first win">🎬</button>
   <button class="btn" id="bRandom" title="Random theme" aria-label="Random theme">🎲</button>
+  <button class="btn" id="bFly" title="Play Fly Swatter" aria-label="Play Fly Swatter">🪰 Fly Swatter</button>
   <button class="btn" id="bHelp">Help</button>
   <button class="btn" id="bInstall" style="display:none;background:#ffd75e;color:#2b1a08;">📲 Install App</button>
   <div id="stats" aria-label="game statistics">0:00 · 0 moves<br>0 wins</div>
@@ -3506,6 +3507,7 @@ class UI {
     const openHelp = () => { $('#help').classList.add('show'); $('#bCloseHelp').focus(); };
     const closeHelp = () => { if($('#help').classList.contains('show')) { $('#help').classList.remove('show'); $('#bHelp').focus(); } };
     $('#bHelp').onclick = openHelp;
+    $('#bFly').onclick = ()=>{ Sfx.click(); if(window.startFlyGame) window.startFlyGame(); };
     $('#bCloseHelp').onclick = closeHelp;
     $('#help').addEventListener('click', e => { if (e.target.id === 'help') closeHelp(); });
     document.addEventListener('keydown',e=>{

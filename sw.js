@@ -1,8 +1,8 @@
 /* Mom's Solitaire service worker: offline-first app shell.
    The bonus video is NEVER cached here — it streams on demand when unlocked. */
-const CACHE = 'moms-solitaire-v3';
+const CACHE = 'moms-solitaire-v4';
 const SHELL = [
-  './', './index.html', './engine.js', './manifest.json', './favicon.png',
+  './', './index.html', './engine.js', './fly-swatter.js', './manifest.json', './favicon.png',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-180.png'
 ];
 

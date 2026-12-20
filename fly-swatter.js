@@ -647,6 +647,7 @@ window.addEventListener("load",function(){
   scheduleTeaser(testMode ? 12000 : 120000+Math.random()*360000);
   scheduleIdleStink();
 });
+window.startFlyGame=startGame;
 window.__flyTest={
   startTeaser:startTeaser, startGame:startGame, endGame:function(){ endGame(true); },
   spawnTestFly:function(t){ if(state.mode) return spawnFly(t||"regular",false); },
